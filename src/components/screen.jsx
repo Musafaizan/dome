@@ -40,7 +40,7 @@ const products = [
         <img 
           src={logo}
           alt="DOME Logo"
-          className="logo"
+          className="logo1"
         />
         
 
